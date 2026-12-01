@@ -123,7 +123,7 @@ export const Sidebar: React.FC = () => {
               className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 focus-visible:outline-none"
             >
               <img
-                src="/icon.svg"
+                src={`${import.meta.env.BASE_URL}icon.svg`}
                 alt="NEUROWAVE emblem"
                 className="h-7 w-7 rounded-md shrink-0"
               />
@@ -160,7 +160,11 @@ export const Sidebar: React.FC = () => {
           <aside className="relative z-10 flex w-72 max-w-[82vw] flex-col bg-white dark:bg-[#080D1B] border-r border-slate-200 dark:border-white/10 shadow-2xl">
             <div className="flex h-16 items-center justify-between border-b border-slate-200 dark:border-white/[0.07] px-4">
               <div className="flex items-center gap-2.5">
-                <img src="/icon.svg" alt="NEUROWAVE emblem" className="h-7 w-7 rounded-md" />
+                <img
+                  src={`${import.meta.env.BASE_URL}icon.svg`}
+                  alt="NEUROWAVE emblem"
+                  className="h-7 w-7 rounded-md"
+                />
                 <span className="font-display text-base font-bold tracking-tight text-slate-900 dark:text-white">
                   NEUROWAVE
                 </span>
