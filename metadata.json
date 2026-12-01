@@ -1,0 +1,6 @@
+{
+  "name": "NEUROWAVE",
+  "description": "Advanced brainwave audio studio and focus workspace for generating binaural beats, monaural beats, isochronic tones, and procedural ambient soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
